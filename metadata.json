@@ -1,0 +1,6 @@
+{
+  "name": "딩스튜디오 (Ding Studio)",
+  "description": "로고 디자인 및 하이엔드 반응형 웹사이트 제작 전문 에이전시 딩스튜디오 — 통합 CMS 및 디자인 커스터마이징 대시보드 포함",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
